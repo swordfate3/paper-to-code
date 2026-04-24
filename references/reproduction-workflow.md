@@ -4,7 +4,7 @@ Use this reference when converting a paper into an implementation plan.
 
 ## Reading Passes
 
-Before reading, extract the paper with the strongest available PDF path. Prefer a dedicated PDF skill for scanned documents, tables, figures, and layout-sensitive algorithm boxes. Use the bundled script only as a fallback for simple text PDFs.
+Before reading, use `pdf-extraction-routing.md` to produce a trustworthy Markdown/text extraction. Do not start the implementation map until method-critical formulas, algorithm boxes, tables, and figures are readable enough to reason from.
 
 Read the paper in passes:
 
