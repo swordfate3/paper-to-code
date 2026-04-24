@@ -4,6 +4,8 @@ Use this reference when converting a paper into an implementation plan.
 
 ## Reading Passes
 
+Before reading, extract the paper with the strongest available PDF path. Prefer a dedicated PDF skill for scanned documents, tables, figures, and layout-sensitive algorithm boxes. Use the bundled script only as a fallback for simple text PDFs.
+
 Read the paper in passes:
 
 1. Scope pass: identify the task, claimed contribution, inputs, outputs, and target domain.
