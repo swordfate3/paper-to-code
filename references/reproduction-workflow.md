@@ -11,7 +11,8 @@ Read the paper in passes:
 1. Scope pass: identify the task, claimed contribution, inputs, outputs, and target domain.
 2. Method pass: extract formulas, algorithm boxes, architecture diagrams, losses, constraints, and data flow.
 3. Experiment pass: capture datasets, metrics, baselines, hyperparameters, preprocessing, and evaluation protocol.
-4. Implementation pass: mark every detail that must become code, config, data, tests, or documentation.
+4. Artifact pass: collect supplementary code, data, pretrained models, appendices, and official repositories.
+5. Implementation pass: mark every detail that must become code, config, data, tests, or documentation.
 
 Prefer implementation-relevant notes over broad summaries.
 
@@ -29,6 +30,7 @@ Use it to separate:
 - Support utilities such as preprocessing, scoring, or visualization.
 - Experiment-only pieces such as large training loops or benchmark scripts.
 - Unavailable pieces such as closed datasets or missing checkpoints.
+- External artifacts such as official code repositories, pretrained weights, or supplementary data that can validate the implementation.
 
 Keep the map small enough to guide the next implementation step.
 

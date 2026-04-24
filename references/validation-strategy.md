@@ -20,6 +20,7 @@ Do not skip lower rungs when they are cheap.
 Look for verification material in:
 
 - Algorithm boxes and worked examples.
+- Official supplementary code, data, pretrained weights, or test vectors linked by the paper.
 - Tables with intermediate values.
 - Stated invariants, constraints, or conservation rules.
 - Figures that imply shape or monotonic behavior.

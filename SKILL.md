@@ -12,7 +12,7 @@ Use this skill to turn a research paper PDF into a traceable, tested code implem
 1. Locate the paper PDF and the target codebase. If either is ambiguous, ask for the missing path.
 2. Inspect the repository before designing changes. Identify language, framework, tests, entry points, and coding conventions.
 3. Extract paper content before interpreting the method. Read `references/pdf-extraction-routing.md` and choose the best available PDF/OCR path for this paper; use `scripts/extract_pdf_text.py` only as the final fallback for simple text PDFs.
-4. Read for implementation, not summary. Capture the task, method, formulas, algorithm boxes, assumptions, inputs, outputs, metrics, and experimental setup.
+4. Read for implementation, not summary. Capture the task, method, formulas, algorithm boxes, assumptions, inputs, outputs, metrics, experimental setup, and any supplementary code or data links.
 5. Create a paper-to-code map before editing: paper concept -> module/function/data structure/test/check.
 6. Implement the smallest coherent version that can be verified. Keep changes aligned with the existing repository.
 7. Add focused tests, examples, or sanity checks from paper-derived behavior.
@@ -38,6 +38,7 @@ Extraction quality affects implementation quality. Do not implement from damaged
 - Prefer the target repository's existing stack, architecture, naming, and test style.
 - If the paper and repository do not constrain the language or framework, choose a simple common stack and state the choice.
 - Separate required method implementation from optional experiment reproduction.
+- If the paper provides supplementary code or data, use it to clarify interfaces, constants, validation vectors, and expected outputs; do not blindly copy it unless the user asks for a port.
 - Keep formulas close to their tests. Include shape, unit, indexing, and numerical convention checks where relevant.
 - Track assumptions for missing datasets, omitted hyperparameters, ambiguous notation, unavailable checkpoints, and proprietary dependencies.
 - Avoid creating a standalone project when the user asked to modify an existing repository.
