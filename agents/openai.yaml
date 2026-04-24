@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper to Code"
+  short_description: "Turn PDF research papers into verified code"
+  default_prompt: "Use $paper-to-code to read this research paper PDF, implement the method in the current repository, and verify the result."
